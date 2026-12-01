@@ -50,11 +50,9 @@ A CCR output-oriented DEA model was used with constant returns to scale (CRS). F
 The efficient colleges can serve as benchmarks for others. The colleges near the frontier mainly need targeted improvements in placement performance, industry partnerships, and student support. The least efficient college would benefit from a structured improvement plan focused on graduation outcomes, placement success, and staff optimization.
 
 ## Project Files
-- [README.md](README.md): Project summary and instructions
 - [DEA_College_Data.csv](DEA_College_Data.csv): Source dataset
 - Lingo1.lg4 to Lingo10.lg4: LINGO model files for the 10 colleges
 
 
-## Notes
-This README is intended to give a concise overview of the DEA project. The full analysis and interpretation can be expanded further in a formal report or presentation.
+
 
